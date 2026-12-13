@@ -1,5 +1,7 @@
 # Fieldwork Commerce
 
+[Open the live Fieldwork storefront](https://fieldwork-uditraj952.onrender.com/)
+
 Fieldwork is a React storefront with a Node.js and Express API and a PostgreSQL data layer.
 
 ## Run locally
